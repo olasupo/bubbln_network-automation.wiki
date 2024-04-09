@@ -26,7 +26,7 @@ Bubbln introduces a groundbreaking solution by integrating artificial intelligen
 * 	**Potential Security Risks**: As with any automation tool, improper configurations or misinterpretation of instructions could lead to security vulnerabilities.
 * 	**Training Data Limitations:** ChatGPT's responses are based on the training data it was exposed to, which might not cover every possible network scenario.
 * 	**Unforeseen Scenarios**: Bubbln may encounter scenarios that were not adequately covered during its training, leading to unexpected results.
-* 	**Handling Edge Cases: **Edge cases, such as rare network configurations or unique protocols, may not be handled optimally by Bubbln.
+* 	**Handling Edge Cases** : Edge cases, such as rare network configurations or unique protocols, may not be handled optimally by Bubbln.
 * 	**Ongoing Model Updates**: ChatGPT models are continually evolving, and updates to the underlying AI model might introduce new behaviours or errors.
 * 	**Debugging and Error Handling**: 
 
